@@ -11,7 +11,7 @@ return new class extends Migration {
             $table->id();
             $table->string('title', 150);
             $table->string('author', 100);
-            $table->year('year')->nullable();
+            $table->integer('year')->nullable();
             $table->timestamps();
         });
     }
